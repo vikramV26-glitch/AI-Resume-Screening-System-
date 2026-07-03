@@ -1,0 +1,15 @@
+Accuracy: 1.000
+Weighted F1: 1.000
+
+                      precision    recall  f1-score   support
+
+      Data Scientist       1.00      1.00      1.00        12
+   Financial Analyst       1.00      1.00      1.00        12
+  Frontend Developer       1.00      1.00      1.00        12
+          HR Manager       1.00      1.00      1.00        12
+Marketing Specialist       1.00      1.00      1.00        12
+   Software Engineer       1.00      1.00      1.00        12
+
+            accuracy                           1.00        72
+           macro avg       1.00      1.00      1.00        72
+        weighted avg       1.00      1.00      1.00        72
